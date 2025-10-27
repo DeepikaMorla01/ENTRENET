@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "392871045161",
+    "project_id": "entrenet-app",
+    "storage_bucket": "entrenet-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392871045161:android:ae8c846c1b2025582d1438",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcUdTOA53Wa1ofSTUCQABhVYSfh4tkkzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392871045161:android:7074042e3089924a2d1438",
+        "android_client_info": {
+          "package_name": "com.example.entrenet_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcUdTOA53Wa1ofSTUCQABhVYSfh4tkkzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392871045161:android:3564b1cb98693c5b2d1438",
+        "android_client_info": {
+          "package_name": "com.example.network_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcUdTOA53Wa1ofSTUCQABhVYSfh4tkkzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
